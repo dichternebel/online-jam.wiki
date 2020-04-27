@@ -1,5 +1,3 @@
-﻿## Configure Jamulus Client
-
 Open up Jamulus and click on the ugly Settings button.
 On the Soundcard settings select *"Voicemeter AUX Virtual ASIO"* as Device and leave the rest as is.
 
