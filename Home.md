@@ -14,15 +14,15 @@ You should see something like this on your workbench... uhmmm... desktop now:
 Now let's go on and configure some stuff to make this work:
 
 #### Mandatory stuff
-1. [Configure ur DAW (e.g. Ableton)](conf-daw-ableton.md)
-2. [Configure Voicemeeter Banana for DAW only](conf-voicemeeter1.md)
+1. [Configure ur DAW (e.g. Ableton)](conf-daw-ableton)
+2. [Configure Voicemeeter Banana for DAW only](conf-voicemeeter1)
 
 or
 
-2. [Configure Voicemeeter Banana for DAW + analog input](conf-voicemeeter2.md)
-3. [Configure Jamulus Client](conf-jamulus.md)
+2. [Configure Voicemeeter Banana for DAW + analog input](conf-voicemeeter2)
+3. [Configure Jamulus Client](conf-jamulus)
 
 ### Optional stuff
-4. [Set up ur own Jamulus Server](conf-jamulus-s.md)
+4. [Set up ur own Jamulus Server](conf-jamulus-s)
 
 Have fun!
