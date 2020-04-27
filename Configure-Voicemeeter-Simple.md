@@ -1,5 +1,3 @@
-﻿## Configure Voicemeeter for your DAW only
-
 Please take a close look at this screenshot since it has to be exactly the same on your site:
 ![](Assets/conf-voicemeeter.jpg)
 
@@ -14,4 +12,4 @@ We now have Voicemeeter Banana set up to route the signal that comes from your D
 So yes,that is working as expected. And no, we don't hear a f**** thing yet.
 The only signal that is currently going to your hardware audio device is the AUX channel. And you might already guess that: That will come from Jamulus in the next step...
 
--> [Configure Jamulus Client](conf-jamulus.md)
+-> [Configure Jamulus Client](Configure-Jamulus-Client)
