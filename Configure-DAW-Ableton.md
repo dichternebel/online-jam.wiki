@@ -1,5 +1,3 @@
-﻿## Configure DAW - Ableton
-
 **Attention:** This will change the global settings in Ableton Live. You should note your current settings somehow in order to switch back later.
 
 In your DAW all you have to do is to change your audio device to the newly installed virtual device that came with the installation of Voicemeeter Banana.
