@@ -11,6 +11,9 @@ So let's get started by installing software:
 You should see something like this on your workbench... uhmmm... desktop now:
 ![](Assets/icons_voicemeeter_jamulus.jpg)
 
+This approach follows the *"Rule Number One!"* since it is crucial for having audio that is in sync. For more information on this topic, please have a look here:
+https://github.com/corrados/jamulus/wiki/Software-Manual#rule-number-one
+
 Now let's go on and configure some stuff to make this work:
 
 #### Mandatory stuff
@@ -24,5 +27,7 @@ or
 
 ### Optional stuff
 4. [Set up ur own Jamulus Server](Configure-Jamulus-Server)
+
+Keep in mind that you have keep Voicemeeter Banana (and of course Jamulus) opened up and running, otherwise the audio engine in Voicemeeter Banana will be stopped, since it is not running as a service.
 
 Have fun!
