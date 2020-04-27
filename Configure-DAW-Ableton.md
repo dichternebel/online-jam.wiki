@@ -12,9 +12,9 @@ Change the Channel Configuration to fit your previous setup in order not mess up
 *My advice:*<br />
 In order to have a separate Cue strip you should configure at least two stereo outputs. As input I would suggest two mono inputs. We'll need them later if you want to use an analog input alongside your config.
 
--> [Configure Voicemeeter Banana for DAW only](conf-voicemeeter1.md)<br />
+-> [Configure Voicemeeter Banana for DAW only](Configure-Voicemeeter-Simple)<br />
 or<br />
--> [Configure Voicemeeter Banana for DAW + analog input](conf-voicemeeter2.md)
+-> [Configure Voicemeeter Banana for DAW + analog input](Configure-Voicemeeter-Advanced)
 
 
 
