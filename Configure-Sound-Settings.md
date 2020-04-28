@@ -12,4 +12,6 @@ You should also change your system sound card settings if you want to try it wit
 
 ![](Assets/win-sound-settings.png)
 
+-> [Configure your DAW](Configure-DAW-Ableton)
+
 
