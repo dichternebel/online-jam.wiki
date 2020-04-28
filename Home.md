@@ -17,15 +17,12 @@ https://github.com/corrados/jamulus/wiki/Software-Manual#rule-number-one
 Now let's go on and configure some stuff to make this work:
 
 #### Mandatory stuff
-1. [Configure ur DAW (e.g. Ableton)](Configure-DAW-Ableton)
-2. [Configure Voicemeeter Banana for DAW only](Configure-Voicemeeter-Simple)
-
-or
-
-2. [Configure Voicemeeter Banana for DAW + analog input](Configure-Voicemeeter-Advanced)
+0. [Configure your sound settings](Configure-Sound-Settings)
+1. [Configure your DAW (e.g. Ableton)](Configure-DAW-Ableton)
+2. [Configure Voicemeeter Banana](Configure-Voicemeeter-Simple)
 3. [Configure Jamulus Client](Configure-Jamulus-Client)
 
-### Optional stuff
+#### Optional stuff
 4. [Set up ur own Jamulus Server](Configure-Jamulus-Server)
 
 Keep in mind that you have keep Voicemeeter Banana (and of course Jamulus) opened up and running, otherwise the audio engine in Voicemeeter Banana will be stopped, since it is not running as a service.

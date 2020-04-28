@@ -4,17 +4,23 @@ In your DAW all you have to do is to change your audio device to the newly insta
 
 Go to your settings dialog and select Audio.
 The driver type should be already set to ASIO.
-Now for the Audio Device you have to choose *"Voicemeeter Virtual Asio"*:
-![](Assets/conf-daw-ableton-audio.jpg)
+Now for the Audio Device you have to choose *"**Voicemeeter Virtual ASIO**"*:
 
-Change the Channel Configuration to fit your previous setup in order not mess up existing settings.
+![](Assets/conf-ableton-audio-device.png)
 
-*My advice:*<br />
-In order to have a separate Cue strip you should configure at least two stereo outputs. As input I would suggest two mono inputs. We'll need them later if you want to use an analog input alongside your config.
+Again make sure this is set to **48kHz**!
 
--> [Configure Voicemeeter Banana for DAW only](Configure-Voicemeeter-Simple)<br />
-or<br />
--> [Configure Voicemeeter Banana for DAW + analog input](Configure-Voicemeeter-Advanced)
+Change the channel configuration like this in order to make use of some external analog gear you might have already connected to your sound card:
+
+![](Assets/conf-ableton-audio-input.png)
+
+VoiceMeeter Banana will let your second and your fourth analog input die, so you have to use input 1 and input 3 on your sound card to get two separated mono inputs.
+
+If you need a CUE output your settings should look like this:
+
+![](Assets/conf-ableton-audio-output.png)
+
+-> [Configure Voicemeeter Banana](Configure-Voicemeeter-Simple)<br />
 
 
 
