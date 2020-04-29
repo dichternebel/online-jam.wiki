@@ -8,19 +8,18 @@ Now for the Audio Device you have to choose *"**Voicemeeter Virtual ASIO**"*:
 
 ![](Assets/conf-ableton-audio-device.png)
 
-Again make sure this is set to **48kHz**!
+Again make sure this is set to **48kHz** and **128 samples**!
 
-Change the channel configuration like this in order to make use of some external analog gear you might have already connected to your sound card:
+The following is optional and also depends on your hardware. **You should configure at least one stereo output.** 
+
+Change the channel configuration like this in order to make use of some external analog gear you might have already connected to your sound card. This will provide two mono inputs and one stereo input from my sound card:
 
 ![](Assets/conf-ableton-audio-input.png)
 
-VoiceMeeter Banana will let your second and your fourth analog input die, so you have to use input 1 and input 3 on your sound card to get two separated mono inputs.
+VoiceMeeter Banana will let your second and your fourth analog input die, so you have to use input 1 and input 3 (or 2 and 4) on your sound card to get two separated mono inputs.
 
 If you need a CUE output your settings should look like this:
 
 ![](Assets/conf-ableton-audio-output.png)
 
--> [Configure Voicemeeter Banana](Configure-Voicemeeter-Simple)<br />
-
-
-
+-> [Configure Voicemeeter Banana](Configure-Voicemeeter)

@@ -19,7 +19,7 @@ Now let's go on and configure some stuff to make this work:
 #### Mandatory stuff
 0. [Configure your sound settings](Configure-Sound-Settings)
 1. [Configure your DAW (e.g. Ableton)](Configure-DAW-Ableton)
-2. [Configure Voicemeeter Banana](Configure-Voicemeeter-Simple)
+2. [Configure Voicemeeter Banana](Configure-Voicemeeter)
 3. [Configure Jamulus Client](Configure-Jamulus-Client)
 
 #### Optional stuff
