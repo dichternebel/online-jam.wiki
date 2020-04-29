@@ -22,4 +22,4 @@ If you need a CUE output your settings should look like this:
 
 ![](Assets/conf-ableton-audio-output.png)
 
--> [Configure Voicemeeter Banana](Configure-Voicemeeter)
+That's that! All done!

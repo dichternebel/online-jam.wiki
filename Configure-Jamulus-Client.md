@@ -6,13 +6,11 @@ On Misc group settings please change to Stereo and according to your internet co
 Here's my current setup:
 ![](Assets/conf-jamulus-client-settings.png)
  
-**We are done! Yeeaahh!**
-
 Now close the settings dialog and connect to a server. If you do not have a private server set up and running yet, try one from the list that is near your location aka low ping. ;-)
 
 ![](Assets/conf-jamulus-client-connection.jpg)
 
 The best server on this list is *Bierimpuls* (= beer impulse) :-D!
 
-That's all for the mandatory stuff!<br />
-I hope it worked for you.
+Now it's time to configure your DAW:
+-> [Configure your DAW](Configure-DAW-Ableton)

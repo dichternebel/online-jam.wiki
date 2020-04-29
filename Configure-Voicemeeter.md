@@ -6,7 +6,7 @@ Next thing is that you want to have the virtual inputs configured. For the **"Vo
 
 ![](Assets/voicemeeter-input-settings.png)
 
-In the current scenario I've selected all routings for the hardware input strips to **"B1"** in order to use my analog inputs of the hardware sound card. This setting matches the I/O setting that we did in Ableton Live. The master sections are all in *"Normal mode"*. 
+In the current scenario I've selected all routings for the hardware input strips to **"B1"** in order to use my analog inputs of the hardware sound card. This setting matches the I/O setting that we will do in Ableton Live. The master sections are all in *"Normal mode"*. 
 
 Now click on Menu -> System Settings/Options to check and tweak your sample rate and buffer size:
 

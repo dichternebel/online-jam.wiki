@@ -17,4 +17,4 @@ You should also change your system sound card settings if you want to try it wit
 
 Of course it's your decision to use another default setting but this tutorial is dealing with 16Bit/48kHz which should be more than enough for our purpose of jamming online.
 
--> [Configure your DAW](Configure-DAW-Ableton)
+-> [Configure your DAW](Configure-Voicemeeter)
