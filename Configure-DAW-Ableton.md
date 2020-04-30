@@ -8,7 +8,7 @@ Now for the Audio Device you have to choose *"**Voicemeeter Virtual ASIO**"*:
 
 ![](Assets/conf-ableton-audio-device.png)
 
-Again make sure this is set to **48kHz** and **128 samples**!
+Again make sure this is set to **48kHz**!
 
 The following is optional and also depends on your hardware. **You should configure at least one stereo output.** 
 

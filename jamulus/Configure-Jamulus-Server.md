@@ -14,7 +14,7 @@ Now to the point: What if you want to run a server e.g. on a hosted VM like on A
 
 If you want to run Jamulus on a Windows OS you might already have noticed that there is no option to install and run it as a service. But this is a must since we can not leave a remote session open all the time and of course we want Jamulus to run automatically even after a reboot.
 
-![](Assets/nssm_logo.jpg)
+![](../Assets/nssm_logo.jpg)
 
 There are several options to solve this issue but I always suggest to use NSSM for that purpose. NSSM is the Non-Sucking Service Manager that you may download here: http://nssm.cc/download
 
@@ -28,19 +28,19 @@ and for the arguments this:<br />
 `--nogui -s`<br />
 Leave the other tabs as is and click "Install service":
 
-![](Assets/nssm-application.png)
+![](../Assets/nssm-application.png)
 
 Now open the windows services by using **Win+R** and starting **services.msc** :
 
-![](Assets/windows-run.png)
+![](../Assets/windows-run.png)
 
 Search for the JamulusServer service and click start:
 
-![](Assets/windows-services.png)
+![](../Assets/windows-services.png)
 
 Now you have to open the firewall ports 22122-22125 on UDP as an allowed inbound rule:
 
-![](Assets/windows-firewall.png)
+![](../Assets/windows-firewall.png)
 
 And finally allow these ports in Azure Portal or AWS management console for this VM. If you are using another hoster or provider these port settings might be slightly different so I will not post any screenshots on that.
 

@@ -12,7 +12,7 @@ Now click on Menu -> System Settings/Options to check and tweak your sample rate
 
 ![](Assets/voicemeeter-system-settings.png)
 
-In this dialog you can check if all of your devices are using the same sample rate. I changed the buffer size and sample rate of the ASIO settings from default to the values of my hardware sound card and also changed the preferred sample rate to 48kHz (what I suggested in step 0). A buffer size of 128 is the preferred setting for using Jamulus! So we are tweaking our settings to match that:
+In this dialog you can check if all of your devices are using the same sample rate. I changed the buffer size and sample rate of the ASIO settings from default to the values of my hardware sound card and also changed the preferred sample rate to 48kHz (what I suggested in step 0). So we are tweaking our settings to match that:
 
 ![](Assets/voicemeeter-system-settings-dialog.png)
 
@@ -20,6 +20,4 @@ In this dialog you can check if all of your devices are using the same sample ra
 We now have Voicemeeter Banana set up to route the signal that comes from your DAW directly to "B2" so we are not able to hear our DAW at the moment.
 So yes, this is working as expected. And no, we don't hear a f**** thing yet.
 
-The only signal that is currently going to your hardware audio device is the AUX channel. And you might guess already: That will come from Jamulus in the next step...
-
--> [Configure Jamulus Client](Configure-Jamulus-Client)
+The only signal that is currently going to your hardware audio device is the AUX channel. And you might already guess: that will come in the next step when we configure our jam client.
