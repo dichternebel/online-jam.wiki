@@ -16,7 +16,7 @@ Now let's go on and configure some stuff in following order to make this work:
 #### Mandatory stuff
 0. [Configure your sound settings](Configure-Sound-Settings)
 1. [Configure Voicemeeter Banana](Configure-Voicemeeter)
-2. [Configure JamKazam client](jamkazam/Configure-Jamkazam-Client)
+2. [Configure JamKazam client](Configure-Jamkazam-Client)
 3. [Configure your DAW (e.g. Ableton)](Configure-DAW-Ableton)
 
 After doing all this configuration you should be able to join or create a session within JamKazam and play sounds from your DAW.
