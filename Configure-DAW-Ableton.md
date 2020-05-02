@@ -18,11 +18,14 @@ In the meantime we will find another ASIO Link Pro config instance in the Window
 
 ![](Assets/conf-asio-link-pro-ableton-1.png)
 
-Now disable all existing routes like before. And you're done but if you have configured inputs like me having four of them please change settings like this:
+Now disable all existing routes like before and you're done!
+
+If you have inputs configured you want to route all your hardware inputs directly to the host in mix.
+I have configured 4 inputs and my settings look like this:
 
 ![](Assets/conf-asio-link-pro-ableton-2.png)
 
-which is done by the following matrix settings for ASIO DRIVER IN 'IN-MIX':
+Which is done by the following matrix settings for ASIO DRIVER IN 'IN-MIX':
 
 ![](Assets/conf-asio-link-pro-ableton-3.png)
 

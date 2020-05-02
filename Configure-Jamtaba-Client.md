@@ -32,6 +32,6 @@ Now save this setting. I named it "ASIO JamTaba".
 
 If everything went smooth you should now have configured three instances of ASIO Link Pro and they are still running as a background process. Now play some tunes and you should hear them and also see a signal in JamTaba's VU-Meter.
 
-And beleive it or not! That was that! Done! Ready to jam! ^^
+And believe it or not! That was that! Done! Ready to jam! ^^
 
 *"Und alle so yeeeaahhh!"*
