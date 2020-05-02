@@ -8,7 +8,7 @@ So let's get started by installing software:
 2. Reboot!
 3. JamKazam: https://www.jamkazam.com/downloads
 
-You should see something like this on your desktop now:
+You should see something like this on your desktop now:<br />
 ![](Assets/icons_voicemeeter_jamkazam.PNG)
 
 Now let's go on and configure some stuff in following order to make this work:

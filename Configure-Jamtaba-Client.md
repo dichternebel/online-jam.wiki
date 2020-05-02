@@ -13,6 +13,7 @@ Now choose your input channels by clicking on "no input":
 And select Stereo -> LinkIn1 [1+2]
 
 ![](Assets/conf-asio-link-pro-jamtaba-2.png)
+
 By doing so you have correctly selected Channel 5+6! Strange, eh? Remember the routes we set up earlier...? Who cares!? ;-)
 
 ![](Assets/conf-asio-link-pro-jamtaba-4.png)
@@ -34,5 +35,3 @@ If everything went smooth you should now have configured three instances of ASIO
 And beleive it or not! That was that! Done! Ready to jam! ^^
 
 *"Und alle so yeeeaahhh!"*
-
-

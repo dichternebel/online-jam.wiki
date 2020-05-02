@@ -1,13 +1,13 @@
 
 Good thing about running a Jamulus server is that you do not require another download. Basically if you run Jamulus with the option **jamulus.exe -s** it starts in server mode and that is that.
 
-I will not duplicate the already existing documentation because it is good and that is enough. You will find information on how to set up your own server here:
+I will not duplicate the already existing documentation because it is good and that is enough. You will find information on how to set up your own server here:<br />
 https://github.com/corrados/jamulus/wiki/Running-a-Server
 
-For configuring a private server, please have a look here:
+For configuring a private server, please have a look here:<br />
 https://github.com/corrados/jamulus/wiki/Running-a-Private-Server
 
-And for an overview of the existing command line options look here:
+And for an overview of the existing command line options look here:<br />
 https://github.com/corrados/jamulus/wiki/Command-Line-Options
 
 Now to the point: What if you want to run a server e.g. on a hosted VM like on Azure or AWS? For Linux already exist a couple of docs how to do that but I did not find anything regarding Windows. So let's go!

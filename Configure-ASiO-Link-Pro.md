@@ -12,14 +12,17 @@ Now that you have installed **ASIO Link Pro** and the **patch** open the ASIO Li
 ![](Assets/conf-asio-link-pro-tool.png)
 
 Also a second screen should have appeared:
+
 ![](Assets/conf-asio-link-pro-soundcard.png)!
 
 ARRRGGGHHHH!!!!! WTF!!!???! Ok, calm down. On the upper section all you have to do is to select your sound card and **Enable multi-clients**:
+
 ![](Assets/conf-asio-link-pro-soundcard-1.png)
 
 Now delete all existing connections by clicking on each **"X"** that you can see on this beautiful UI.
 
 All we want to do is configuring the ASIO related stuff seen here:
+
 ![](Assets/conf-asio-link-pro-soundcard-2.png)
 
 And in detail we only need to tweak the "LOOPER IN" and "LOOPER OUT" settings. Good thing is, that when you click on "IN-MIX" and "OUT-MIX" a matrix is shown and you may enter following settings quite easy(?) now:

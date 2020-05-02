@@ -8,7 +8,7 @@ So let's get started by installing software:
 2. Reboot!
 3. Jamulus: https://sourceforge.net/projects/llcon/files/
 
-You should see something like this on your desktop now:
+You should see something like this on your desktop now:<br />
 ![](Assets/icons_voicemeeter_jamulus.jpg)
 
 This approach follows the *"Rule Number One!"* since it is crucial for having audio that is in sync. For more information on this topic, please have a look here:
