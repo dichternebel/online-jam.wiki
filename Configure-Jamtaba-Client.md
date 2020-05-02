@@ -8,11 +8,11 @@ Click "ok" to close the dialog.
 
 Now choose your input channels by clicking on "no input":
 
-![](assets/conf-asio-link-pro-jamtaba-3.png)
+![](Assets/conf-asio-link-pro-jamtaba-3.png)
 
 And select Stereo -> LinkIn1 [1+2]
 
-![](assets/conf-asio-link-pro-jamtaba-2.png)
+![](Assets/conf-asio-link-pro-jamtaba-2.png)
 By doing so you have correctly selected Channel 5+6! Strange, eh? Remember the routes we set up earlier...? Who cares!? ;-)
 
 ![](Assets/conf-asio-link-pro-jamtaba-4.png)
