@@ -8,7 +8,7 @@ So let's get started by installing software:
 2. Reboot!
 3. Jamulus: https://sourceforge.net/projects/llcon/files/
 
-You should see something like this on your workbench... uhmmm... desktop now:
+You should see something like this on your desktop now:
 ![](Assets/icons_voicemeeter_jamulus.jpg)
 
 This approach follows the *"Rule Number One!"* since it is crucial for having audio that is in sync. For more information on this topic, please have a look here:
@@ -20,7 +20,7 @@ Now let's go on and configure some stuff in following order to make this work:
 0. [Configure your sound settings](Configure-Sound-Settings)
 1. [Configure Voicemeeter Banana](Configure-Voicemeeter)
 2. [Configure Jamulus Client](Configure-Jamulus-Client)
-3. [Configure your DAW (e.g. Ableton)](Configure-DAW-Ableton)
+3. [Configure your DAW (e.g. Ableton)](Configure-DAW-Ableton-VMB)
 
 #### Optional stuff
 4. [Set up ur own Jamulus Server](Configure-Jamulus-Server)
