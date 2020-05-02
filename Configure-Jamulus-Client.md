@@ -12,4 +12,4 @@ Now close the settings dialog and connect to a server. If you do not have a priv
 
 The best server on this list is *Bierimpuls* (= beer impulse) :-D!
 
-Now it's time to -> [Configure your DAW](Configure-DAW-Ableton)
+Now it's time to -> [Configure your DAW](Configure-DAW-Ableton-VMB)

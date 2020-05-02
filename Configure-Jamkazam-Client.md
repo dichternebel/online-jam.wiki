@@ -13,8 +13,4 @@ Now you should see something like this in your account's audio profile settings 
 
 ![](Assets/jamkazam-audioprofile.PNG)
 
-Now it's time to -> [Configure your DAW](Configure-DAW-Ableton)
-
-
-
-
+Now it's time to -> [Configure your DAW](Configure-DAW-Ableton-VMB)
