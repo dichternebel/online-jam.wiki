@@ -22,7 +22,7 @@ Extract the zip file to wherever you want, e.g. to C:\nssm and open a command pr
 
 `nssm.exe install JamulusServer`
 
-It will the open a dialog where you choose the executable that you want to run as a service. If you did not change the installation location of Jamulus you will enter this for the path:<br />
+It will then open a dialog where you choose the executable that you want to run as a service. If you did not change the installation location of Jamulus you will enter this for the path:<br />
 `C:\Program Files (x86)\Jamulus\jamulus.exe`<br />
 and for the arguments this:<br />
 `--nogui -s`<br />
