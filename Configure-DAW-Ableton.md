@@ -10,9 +10,13 @@ Now for the Audio Device you have to choose *"**ASIO Link Pro**"*:
 
 The input settings are optional and also depend on your hardware. If you do not use any analog inputs you may also disable them completely.
 
-**Important:** In my case, I'm using Stereo Output 1/2 with my headphones and since I don't want to hear DAW's direct signal, I disabled them in Ableton Live. That might be different on your site but I think you got the point.
+**Important:** In my case, I'm using my audio device stereo outputs 1/2 with my headphones and since I don't want to hear DAW's direct signal, I disabled them in Ableton Live. I use 3/4 as my master output and 5/6 as CUE out. That might be different on your site but I think you got the point.
 
 ![](Assets/conf-ableton-audio-output-alp.png)
+
+Configure Ableton Live like this in order to make this work:
+
+![](Assets/conf-ableton-master-cue.png)
 
 In the meantime we will find another ASIO Link Pro config instance in the Windows System Tray that was instantiated when we chose the ASIO driver in Ableton Live. Open it and enable **Route to ASIO IN**:
 
