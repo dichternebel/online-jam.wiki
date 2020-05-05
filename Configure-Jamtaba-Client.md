@@ -30,7 +30,7 @@ And again as a matrix:
 
 ![](Assets/conf-asio-link-pro-jamtaba-6.png)
 
-Now save this setting. I named it "ASIO JamTaba".
+Now save this setting. I named it "ASIO JamTaba": [ASIO-JamTaba.OAS](Configs/ASIO-JamTaba.OAS "Link to config file")
 
 If everything went smooth you should now have configured three instances of ASIO Link Pro and they are still running as background processes. Now play some tunes and you should hear them and also see a signal in JamTaba's VU-Meter.
 

@@ -6,7 +6,6 @@ I don't want to hear my direct signal! I want to pass the audio from my DAW thro
 
 So this setup will now do exactly that by only using one stereo output and as many analog inputs as I want of my hardware sound card.
 
-
 Now that you have installed **ASIO Link Pro** and the **patch** open the ASIO Link Pro Tool. Please do configuration like seen on the following screenshot. Depending on your hardware you might change the numer of I/O channels but you may also leave them at the default of 64. But please select at least 6 I/Os. You also might want to enable the *Start with windows* option:
 
 ![](Assets/conf-asio-link-pro-tool.png)
@@ -17,9 +16,16 @@ Now click the green icon on Windows system tray
 
 to open a configuration dialog
 
-![](Assets/conf-asio-link-pro-soundcard.png)!
+![](Assets/conf-asio-link-pro-soundcard.png)
 
-ARRRGGGHHHH!!!!! WTF!!!???! Ok, calm down. On the upper section all you have to do is to select your sound card and **Enable multi-clients**:
+*ARRRGGGHHHH!!!!! WTF!!!???! Ok, calm down... calm down...*
+
+You might now download and use my configuration but it might not work on your site because this is somehow bound to the application executable that is running, but give it a try:
+[ASIO-Link-Tool.OAS](Configs/ASIO-Link-Tool.OAS "Link to config file")
+
+If loading the config is not working here's the manual way:
+
+ On the upper section all you have to do is to select your sound card and **Enable multi-clients**:
 
 ![](Assets/conf-asio-link-pro-soundcard-1.png)
 
@@ -39,6 +45,3 @@ Save this setting now. I called it "ASIO Link Tool".
 You may now close both windows (no! don't click exit! just close them!), they will be hidden and are still accessible in Windows system tray.
 
 That was part one of three!
-
-
-

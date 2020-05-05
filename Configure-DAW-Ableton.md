@@ -46,6 +46,8 @@ Which is done by the following matrix settings for ASIO DRIVER IN 'IN-MIX':
 ---
 
 Now save the settings!<br />
-I named it "ASIO Ableton".
+I named it "ASIO Ableton": [ASIO-Ableton.OAS](Configs/ASIO-Ableton.OAS "Link to config file")
+
+If loading the config is not working here's the manual way:
 
 That was part two and it's still fun, isn't it!? Arggggggghhhh...
