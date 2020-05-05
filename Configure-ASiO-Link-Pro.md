@@ -11,7 +11,11 @@ Now that you have installed **ASIO Link Pro** and the **patch** open the ASIO Li
 
 ![](Assets/conf-asio-link-pro-tool.png)
 
-Also a second screen should have appeared:
+Now click the green icon on Windows system tray
+
+![](Assets/win-system-tray.png)
+
+to open a configuration dialog
 
 ![](Assets/conf-asio-link-pro-soundcard.png)!
 
@@ -32,11 +36,9 @@ And in detail we only need to tweak the "LOOPER IN" and "LOOPER OUT" settings. G
 Now isn't that fun?<br />
 Save this setting now. I called it "ASIO Link Tool".
 
-You may now close both windows, they will be hidden and are still accessible in Windows system tray:
+You may now close both windows (no! don't click exit! just close them!), they will be hidden and are still accessible in Windows system tray.
 
-![](Assets/win-system-tray.png)
-
-That was the first part of three!
+That was part one of three!
 
 
 
